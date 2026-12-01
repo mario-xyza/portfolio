@@ -1,7 +1,8 @@
 export const translations = {
     es: {
         hero: {
-            subtitle: "Estudiante de TI y Desarrollador de Software"
+            subtitle: "Estudiante de TI y Desarrollador de Software",
+            stackLabel: "Stack favorito"
         },
         navbar: {
             about: "Sobre mí",
@@ -27,7 +28,8 @@ export const translations = {
     },
     en: {
         hero: {
-            subtitle: "IT Student & Software Developer"
+            subtitle: "IT Student & Software Developer",
+            stackLabel: "Favorite stack"
         },
         navbar: {
             about: "About",
