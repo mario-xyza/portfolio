@@ -1,27 +1,22 @@
-.cal-sans-regular {
-  font-family: "Cal Sans", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
-  font-family: "Nunito", sans-serif;
-  background-color: rgba(223, 235, 215, 1);
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--brand-tertiary);
 }
 
 @keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(80px); 
+    transform: translateY(80px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);  
+    transform: translateY(0);
   }
 }
 
