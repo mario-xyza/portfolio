@@ -1,0 +1,86 @@
+:root {
+  --font-sans: "Nunito", sans-serif;
+  --font-display: "Cal Sans", sans-serif;
+  --font-logo: "MuseoModerno", sans-serif;
+  --font-size: 16px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --text-xl: 1.25rem;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 12px;
+  --space-xl: 16px;
+  --space-2xl: 24px;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-full: 0;
+  --brand-primary: rgb(128 72 153);
+  --brand-hover: rgb(105 59 126);
+  --brand-dark: rgb(75 42 91);
+  --brand-secondary: rgb(232 220 238);
+  --brand-tertiary: rgb(223 235 215);
+  --brand-muted: rgb(218 205 224);
+  --surface-bg: rgb(239 246 234);
+  --surface-secondary-bg: rgb(214 227 206);
+  --surface-hover: rgb(229 239 222);
+  --text-primary: rgb(34 51 27);
+  --text-secondary: rgb(82 90 78);
+  --text-tertiary: rgb(110 119 105);
+  --border-primary: rgb(34 51 27 / 18%);
+  --border-secondary: rgb(34 51 27 / 10%);
+  --border-selected: var(--brand-primary);
+  --bg-faint: rgb(34 51 27 / 5%);
+  --bg-subtle: rgb(34 51 27 / 8%);
+  --bg-hover: rgb(34 51 27 / 10%);
+  --portfolio-display-size: clamp(
+    calc(var(--font-size) * 3.25),
+    8vw,
+    calc(var(--font-size) * 7.5)
+  );
+  --portfolio-display-leading: 0.78;
+  --portfolio-body-leading: 1.4;
+  --portfolio-subtitle-size: var(--text-xl);
+  --portfolio-caption-tracking: 0.12em;
+  --portfolio-border-width: 1px;
+  --portfolio-content-max: calc(var(--space-2xl) * 58);
+  --portfolio-hero-min-height: calc(100vh - (var(--space-2xl) * 4));
+  --portfolio-frame-tilt: 1.5deg;
+  --portfolio-title-tilt: 0.8deg;
+  --portfolio-title-lift: var(--space-sm);
+  --portfolio-subtitle-tilt: -0.35deg;
+  --portfolio-paper-tilt: 0.35deg;
+  --portfolio-copy-angle: 96deg;
+  --portfolio-copy-line-gap: calc(var(--space-2xl) * 2.5);
+  --portfolio-zine-top: 12%;
+  --portfolio-zine-width: 92%;
+  --portfolio-zine-width-mobile: 118%;
+  --portfolio-zine-height: 76%;
+  --portfolio-fold-tilt: 1.25deg;
+  --portfolio-fold-fade: 12%;
+  --portfolio-zine-copy-height: calc(var(--space-2xl) * 1.75);
+  --portfolio-zine-copy-opacity: 0.28;
+  --portfolio-sketch-width: 1.4px;
+  --portfolio-sketch-opacity: 0.62;
+  --portfolio-swatch-size: var(--space-xl);
+  --portfolio-outer-panel-opacity: 0.72;
+  --portfolio-halftone-height: calc(var(--space-2xl) * 2);
+  --portfolio-halftone-grid: var(--space-sm);
+  --portfolio-halftone-dot: var(--portfolio-border-width);
+  --portfolio-halftone-opacity: 0.22;
+  --portfolio-print-shift: var(--portfolio-border-width);
+  --portfolio-delay-sm: 120ms;
+  --portfolio-delay-md: 220ms;
+  --portfolio-delay-lg: 320ms;
+  --portfolio-motion-duration: 900ms;
+  --portfolio-motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cal-sans-regular {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-weight: var(--font-weight-normal);
+}
